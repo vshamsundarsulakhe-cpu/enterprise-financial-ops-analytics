@@ -1,0 +1,25 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost
+P001,Laptop 1,Laptops,673.01,444.69
+P002,Laptop 2,Laptops,934.11,663.69
+P003,Laptop 3,Laptops,1196.72,832.0
+P004,Laptop 4,Laptops,1382.53,932.89
+P005,Laptop 5,Laptops,971.43,690.81
+P006,Laptop 6,Laptops,1427.97,971.59
+P007,Mobile 1,Mobiles,930.72,716.43
+P008,Mobile 2,Mobiles,870.32,634.73
+P009,Mobile 3,Mobiles,433.15,317.55
+P010,Mobile 4,Mobiles,771.66,600.38
+P011,Mobile 5,Mobiles,632.59,452.06
+P012,Mobile 6,Mobiles,537.22,399.28
+P013,Accessorie 1,Accessories,46.9,28.37
+P014,Accessorie 2,Accessories,68.33,37.21
+P015,Accessorie 3,Accessories,31.98,16.55
+P016,Accessorie 4,Accessories,66.56,40.42
+P017,Accessorie 5,Accessories,64.66,40.71
+P018,Accessorie 6,Accessories,71.96,40.23
+P019,Software 1,Software,150.02,57.91
+P020,Software 2,Software,179.64,71.66
+P021,Software 3,Software,100.9,37.83
+P022,Software 4,Software,165.21,60.03
+P023,Software 5,Software,181.28,48.44
+P024,Software 6,Software,76.34,30.83

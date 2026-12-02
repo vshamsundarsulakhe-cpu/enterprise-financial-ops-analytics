@@ -1,0 +1,24 @@
+// Core measures for the Power BI model (tables loaded from /data)
+Total Revenue      = SUM ( fact_sales[Revenue] )
+Total COGS         = SUM ( fact_sales[COGS] )
+Gross Profit       = [Total Revenue] - [Total COGS]
+Gross Margin %     = DIVIDE ( [Gross Profit], [Total Revenue] )
+
+Total OPEX         = SUM ( fact_opex[OPEX] )
+Total CAPEX        = SUM ( fact_capex[CAPEX] )
+Operating Income   = [Gross Profit] - [Total OPEX]
+Operating Margin % = DIVIDE ( [Operating Income], [Total Revenue] )
+
+Revenue Budget     = SUM ( fact_budget[RevenueBudget] )
+Revenue Var (Abs)  = [Total Revenue] - [Revenue Budget]
+Revenue vs Budget %= DIVIDE ( [Total Revenue], [Revenue Budget] )
+
+Revenue PY         = CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( dim_date[Date] ) )
+Revenue YoY %      = DIVIDE ( [Total Revenue] - [Revenue PY], [Revenue PY] )
+Revenue YTD        = TOTALYTD ( [Total Revenue], dim_date[Date] )
+
+On-Time Delivery % = AVERAGE ( fact_orders[DeliveredOnTime] )
+Avg Days Late      = AVERAGEX ( FILTER ( fact_orders, fact_orders[DaysLate] > 0 ), fact_orders[DaysLate] )
+Avg Stock-out Days = AVERAGE ( fact_inventory[StockOutDays] )
+Backorder Qty      = SUM ( fact_inventory[BackorderQty] )
+Supplier OTIF %    = AVERAGE ( fact_inventory[SupplierOTIF] )

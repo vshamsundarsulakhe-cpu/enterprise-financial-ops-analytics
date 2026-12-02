@@ -1,0 +1,461 @@
+MonthStart,Department,Region,OPEX
+2024-01-01,Operations,North America,11571.71
+2024-01-01,Operations,Europe,11389.59
+2024-01-01,Operations,APAC,8848.12
+2024-01-01,Operations,Middle East & Africa,9174.06
+2024-01-01,Sales,North America,7763.6
+2024-01-01,Sales,Europe,7781.91
+2024-01-01,Sales,APAC,6722.85
+2024-01-01,Sales,Middle East & Africa,8371.02
+2024-01-01,IT,North America,5964.47
+2024-01-01,IT,Europe,5863.26
+2024-01-01,IT,APAC,6375.79
+2024-01-01,IT,Middle East & Africa,5595.31
+2024-01-01,Finance,North America,4537.03
+2024-01-01,Finance,Europe,4797.73
+2024-01-01,Finance,APAC,4837.22
+2024-01-01,Finance,Middle East & Africa,3674.2
+2024-01-01,HR,North America,3378.6
+2024-01-01,HR,Europe,4117.38
+2024-01-01,HR,APAC,3299.1
+2024-01-01,HR,Middle East & Africa,4065.0
+2024-02-01,Operations,North America,11899.07
+2024-02-01,Operations,Europe,9515.28
+2024-02-01,Operations,APAC,9298.92
+2024-02-01,Operations,Middle East & Africa,10877.82
+2024-02-01,Sales,North America,9088.1
+2024-02-01,Sales,Europe,8012.12
+2024-02-01,Sales,APAC,9059.26
+2024-02-01,Sales,Middle East & Africa,8408.64
+2024-02-01,IT,North America,5888.68
+2024-02-01,IT,Europe,5774.47
+2024-02-01,IT,APAC,6458.42
+2024-02-01,IT,Middle East & Africa,5945.21
+2024-02-01,Finance,North America,4230.6
+2024-02-01,Finance,Europe,4445.09
+2024-02-01,Finance,APAC,4635.48
+2024-02-01,Finance,Middle East & Africa,5173.57
+2024-02-01,HR,North America,4743.59
+2024-02-01,HR,Europe,4461.5
+2024-02-01,HR,APAC,3849.84
+2024-02-01,HR,Middle East & Africa,4124.01
+2024-03-01,Operations,North America,12851.24
+2024-03-01,Operations,Europe,14921.87
+2024-03-01,Operations,APAC,15229.73
+2024-03-01,Operations,Middle East & Africa,14163.9
+2024-03-01,Sales,North America,9777.61
+2024-03-01,Sales,Europe,12239.72
+2024-03-01,Sales,APAC,9203.92
+2024-03-01,Sales,Middle East & Africa,11420.31
+2024-03-01,IT,North America,8904.88
+2024-03-01,IT,Europe,8584.21
+2024-03-01,IT,APAC,7639.21
+2024-03-01,IT,Middle East & Africa,9326.3
+2024-03-01,Finance,North America,6387.17
+2024-03-01,Finance,Europe,6512.78
+2024-03-01,Finance,APAC,6569.99
+2024-03-01,Finance,Middle East & Africa,5478.21
+2024-03-01,HR,North America,5563.63
+2024-03-01,HR,Europe,6108.44
+2024-03-01,HR,APAC,5448.2
+2024-03-01,HR,Middle East & Africa,6010.61
+2024-04-01,Operations,North America,13993.59
+2024-04-01,Operations,Europe,15859.04
+2024-04-01,Operations,APAC,16042.26
+2024-04-01,Operations,Middle East & Africa,15990.23
+2024-04-01,Sales,North America,11109.8
+2024-04-01,Sales,Europe,10635.82
+2024-04-01,Sales,APAC,11751.87
+2024-04-01,Sales,Middle East & Africa,10237.28
+2024-04-01,IT,North America,9548.69
+2024-04-01,IT,Europe,9218.57
+2024-04-01,IT,APAC,7804.21
+2024-04-01,IT,Middle East & Africa,8073.2
+2024-04-01,Finance,North America,6879.97
+2024-04-01,Finance,Europe,5693.1
+2024-04-01,Finance,APAC,5378.61
+2024-04-01,Finance,Middle East & Africa,5371.58
+2024-04-01,HR,North America,6205.13
+2024-04-01,HR,Europe,5374.29
+2024-04-01,HR,APAC,5106.07
+2024-04-01,HR,Middle East & Africa,5199.98
+2024-05-01,Operations,North America,16927.41
+2024-05-01,Operations,Europe,16068.21
+2024-05-01,Operations,APAC,14703.02
+2024-05-01,Operations,Middle East & Africa,16428.76
+2024-05-01,Sales,North America,12589.88
+2024-05-01,Sales,Europe,11655.24
+2024-05-01,Sales,APAC,12457.05
+2024-05-01,Sales,Middle East & Africa,12765.02
+2024-05-01,IT,North America,9930.59
+2024-05-01,IT,Europe,8482.22
+2024-05-01,IT,APAC,9320.04
+2024-05-01,IT,Middle East & Africa,10667.69
+2024-05-01,Finance,North America,6254.23
+2024-05-01,Finance,Europe,7751.62
+2024-05-01,Finance,APAC,6855.82
+2024-05-01,Finance,Middle East & Africa,7183.57
+2024-05-01,HR,North America,5982.44
+2024-05-01,HR,Europe,6765.86
+2024-05-01,HR,APAC,5724.49
+2024-05-01,HR,Middle East & Africa,6833.64
+2024-06-01,Operations,North America,14315.81
+2024-06-01,Operations,Europe,14457.82
+2024-06-01,Operations,APAC,13670.07
+2024-06-01,Operations,Middle East & Africa,17780.95
+2024-06-01,Sales,North America,12926.91
+2024-06-01,Sales,Europe,11333.73
+2024-06-01,Sales,APAC,9970.58
+2024-06-01,Sales,Middle East & Africa,13239.42
+2024-06-01,IT,North America,8338.37
+2024-06-01,IT,Europe,8276.5
+2024-06-01,IT,APAC,8448.84
+2024-06-01,IT,Middle East & Africa,8576.72
+2024-06-01,Finance,North America,7661.34
+2024-06-01,Finance,Europe,7044.18
+2024-06-01,Finance,APAC,6460.3
+2024-06-01,Finance,Middle East & Africa,7320.66
+2024-06-01,HR,North America,6671.87
+2024-06-01,HR,Europe,5697.69
+2024-06-01,HR,APAC,5564.43
+2024-06-01,HR,Middle East & Africa,5524.12
+2024-07-01,Operations,North America,15580.14
+2024-07-01,Operations,Europe,13976.98
+2024-07-01,Operations,APAC,15993.13
+2024-07-01,Operations,Middle East & Africa,14821.65
+2024-07-01,Sales,North America,12852.25
+2024-07-01,Sales,Europe,11290.29
+2024-07-01,Sales,APAC,12436.88
+2024-07-01,Sales,Middle East & Africa,12548.94
+2024-07-01,IT,North America,10225.71
+2024-07-01,IT,Europe,9323.33
+2024-07-01,IT,APAC,9110.94
+2024-07-01,IT,Middle East & Africa,8708.89
+2024-07-01,Finance,North America,5874.92
+2024-07-01,Finance,Europe,6180.42
+2024-07-01,Finance,APAC,6313.89
+2024-07-01,Finance,Middle East & Africa,7215.4
+2024-07-01,HR,North America,6808.76
+2024-07-01,HR,Europe,6184.67
+2024-07-01,HR,APAC,6866.55
+2024-07-01,HR,Middle East & Africa,6025.01
+2024-08-01,Operations,North America,14913.21
+2024-08-01,Operations,Europe,14497.89
+2024-08-01,Operations,APAC,12757.66
+2024-08-01,Operations,Middle East & Africa,14091.42
+2024-08-01,Sales,North America,11877.32
+2024-08-01,Sales,Europe,9322.25
+2024-08-01,Sales,APAC,10121.47
+2024-08-01,Sales,Middle East & Africa,9892.32
+2024-08-01,IT,North America,8830.53
+2024-08-01,IT,Europe,7084.68
+2024-08-01,IT,APAC,8107.39
+2024-08-01,IT,Middle East & Africa,7642.16
+2024-08-01,Finance,North America,5664.44
+2024-08-01,Finance,Europe,5862.52
+2024-08-01,Finance,APAC,5653.37
+2024-08-01,Finance,Middle East & Africa,6152.84
+2024-08-01,HR,North America,5132.08
+2024-08-01,HR,Europe,6168.45
+2024-08-01,HR,APAC,5395.61
+2024-08-01,HR,Middle East & Africa,4914.82
+2024-09-01,Operations,North America,11816.14
+2024-09-01,Operations,Europe,13739.14
+2024-09-01,Operations,APAC,11134.22
+2024-09-01,Operations,Middle East & Africa,12158.96
+2024-09-01,Sales,North America,10459.04
+2024-09-01,Sales,Europe,7838.56
+2024-09-01,Sales,APAC,10521.2
+2024-09-01,Sales,Middle East & Africa,8828.32
+2024-09-01,IT,North America,6646.57
+2024-09-01,IT,Europe,7988.02
+2024-09-01,IT,APAC,7210.28
+2024-09-01,IT,Middle East & Africa,6416.41
+2024-09-01,Finance,North America,5603.77
+2024-09-01,Finance,Europe,5781.9
+2024-09-01,Finance,APAC,5258.21
+2024-09-01,Finance,Middle East & Africa,5680.13
+2024-09-01,HR,North America,4279.79
+2024-09-01,HR,Europe,4170.22
+2024-09-01,HR,APAC,4442.54
+2024-09-01,HR,Middle East & Africa,5551.44
+2024-10-01,Operations,North America,11294.0
+2024-10-01,Operations,Europe,14087.77
+2024-10-01,Operations,APAC,11750.68
+2024-10-01,Operations,Middle East & Africa,12480.93
+2024-10-01,Sales,North America,9703.77
+2024-10-01,Sales,Europe,8238.11
+2024-10-01,Sales,APAC,8319.76
+2024-10-01,Sales,Middle East & Africa,8466.29
+2024-10-01,IT,North America,7168.98
+2024-10-01,IT,Europe,6885.27
+2024-10-01,IT,APAC,6321.98
+2024-10-01,IT,Middle East & Africa,6714.61
+2024-10-01,Finance,North America,5813.69
+2024-10-01,Finance,Europe,5319.96
+2024-10-01,Finance,APAC,6004.23
+2024-10-01,Finance,Middle East & Africa,4940.13
+2024-10-01,HR,North America,4468.86
+2024-10-01,HR,Europe,4705.15
+2024-10-01,HR,APAC,4205.22
+2024-10-01,HR,Middle East & Africa,4547.16
+2024-11-01,Operations,North America,10201.16
+2024-11-01,Operations,Europe,11035.37
+2024-11-01,Operations,APAC,9503.29
+2024-11-01,Operations,Middle East & Africa,11888.21
+2024-11-01,Sales,North America,8658.52
+2024-11-01,Sales,Europe,7849.84
+2024-11-01,Sales,APAC,7595.62
+2024-11-01,Sales,Middle East & Africa,8243.79
+2024-11-01,IT,North America,5596.77
+2024-11-01,IT,Europe,6260.31
+2024-11-01,IT,APAC,5750.14
+2024-11-01,IT,Middle East & Africa,6921.56
+2024-11-01,Finance,North America,4478.02
+2024-11-01,Finance,Europe,4512.6
+2024-11-01,Finance,APAC,4859.2
+2024-11-01,Finance,Middle East & Africa,4888.63
+2024-11-01,HR,North America,3769.76
+2024-11-01,HR,Europe,4229.62
+2024-11-01,HR,APAC,4544.49
+2024-11-01,HR,Middle East & Africa,3988.19
+2024-12-01,Operations,North America,10026.45
+2024-12-01,Operations,Europe,12605.46
+2024-12-01,Operations,APAC,12698.71
+2024-12-01,Operations,Middle East & Africa,10169.34
+2024-12-01,Sales,North America,7585.27
+2024-12-01,Sales,Europe,7645.62
+2024-12-01,Sales,APAC,9128.29
+2024-12-01,Sales,Middle East & Africa,9428.9
+2024-12-01,IT,North America,6342.05
+2024-12-01,IT,Europe,7401.77
+2024-12-01,IT,APAC,5606.76
+2024-12-01,IT,Middle East & Africa,6345.12
+2024-12-01,Finance,North America,4249.15
+2024-12-01,Finance,Europe,5501.59
+2024-12-01,Finance,APAC,4364.88
+2024-12-01,Finance,Middle East & Africa,5427.84
+2024-12-01,HR,North America,4727.89
+2024-12-01,HR,Europe,4877.45
+2024-12-01,HR,APAC,4376.28
+2024-12-01,HR,Middle East & Africa,4381.17
+2025-01-01,Operations,North America,10682.45
+2025-01-01,Operations,Europe,10600.94
+2025-01-01,Operations,APAC,12521.91
+2025-01-01,Operations,Middle East & Africa,11137.51
+2025-01-01,Sales,North America,8663.25
+2025-01-01,Sales,Europe,7741.18
+2025-01-01,Sales,APAC,8963.54
+2025-01-01,Sales,Middle East & Africa,7623.71
+2025-01-01,IT,North America,6218.03
+2025-01-01,IT,Europe,6161.7
+2025-01-01,IT,APAC,6142.42
+2025-01-01,IT,Middle East & Africa,7150.5
+2025-01-01,Finance,North America,4351.18
+2025-01-01,Finance,Europe,5316.61
+2025-01-01,Finance,APAC,5317.38
+2025-01-01,Finance,Middle East & Africa,4598.15
+2025-01-01,HR,North America,4557.28
+2025-01-01,HR,Europe,4147.91
+2025-01-01,HR,APAC,4316.2
+2025-01-01,HR,Middle East & Africa,4977.61
+2025-02-01,Operations,North America,12372.43
+2025-02-01,Operations,Europe,14069.85
+2025-02-01,Operations,APAC,13971.69
+2025-02-01,Operations,Middle East & Africa,11299.0
+2025-02-01,Sales,North America,9871.31
+2025-02-01,Sales,Europe,8596.44
+2025-02-01,Sales,APAC,8708.26
+2025-02-01,Sales,Middle East & Africa,9282.5
+2025-02-01,IT,North America,7133.16
+2025-02-01,IT,Europe,8054.62
+2025-02-01,IT,APAC,7990.99
+2025-02-01,IT,Middle East & Africa,7012.52
+2025-02-01,Finance,North America,5736.44
+2025-02-01,Finance,Europe,5872.99
+2025-02-01,Finance,APAC,5575.09
+2025-02-01,Finance,Middle East & Africa,5534.5
+2025-02-01,HR,North America,4840.84
+2025-02-01,HR,Europe,5023.3
+2025-02-01,HR,APAC,4248.2
+2025-02-01,HR,Middle East & Africa,4330.6
+2025-03-01,Operations,North America,14052.87
+2025-03-01,Operations,Europe,16580.15
+2025-03-01,Operations,APAC,13749.83
+2025-03-01,Operations,Middle East & Africa,13003.49
+2025-03-01,Sales,North America,10574.8
+2025-03-01,Sales,Europe,10178.17
+2025-03-01,Sales,APAC,12267.33
+2025-03-01,Sales,Middle East & Africa,10331.61
+2025-03-01,IT,North America,8602.31
+2025-03-01,IT,Europe,9621.42
+2025-03-01,IT,APAC,9432.85
+2025-03-01,IT,Middle East & Africa,9462.35
+2025-03-01,Finance,North America,6733.79
+2025-03-01,Finance,Europe,5935.47
+2025-03-01,Finance,APAC,6699.86
+2025-03-01,Finance,Middle East & Africa,6374.17
+2025-03-01,HR,North America,5396.95
+2025-03-01,HR,Europe,5680.81
+2025-03-01,HR,APAC,6243.83
+2025-03-01,HR,Middle East & Africa,4894.83
+2025-04-01,Operations,North America,18161.58
+2025-04-01,Operations,Europe,17243.82
+2025-04-01,Operations,APAC,15378.88
+2025-04-01,Operations,Middle East & Africa,15746.63
+2025-04-01,Sales,North America,11612.57
+2025-04-01,Sales,Europe,11616.12
+2025-04-01,Sales,APAC,10149.22
+2025-04-01,Sales,Middle East & Africa,10719.62
+2025-04-01,IT,North America,9178.26
+2025-04-01,IT,Europe,8209.55
+2025-04-01,IT,APAC,8348.82
+2025-04-01,IT,Middle East & Africa,10561.69
+2025-04-01,Finance,North America,6998.88
+2025-04-01,Finance,Europe,7695.06
+2025-04-01,Finance,APAC,7170.96
+2025-04-01,Finance,Middle East & Africa,6566.41
+2025-04-01,HR,North America,6821.65
+2025-04-01,HR,Europe,6384.93
+2025-04-01,HR,APAC,6288.24
+2025-04-01,HR,Middle East & Africa,5475.08
+2025-05-01,Operations,North America,15363.62
+2025-05-01,Operations,Europe,14530.06
+2025-05-01,Operations,APAC,14757.19
+2025-05-01,Operations,Middle East & Africa,18830.27
+2025-05-01,Sales,North America,13391.51
+2025-05-01,Sales,Europe,11287.59
+2025-05-01,Sales,APAC,11362.81
+2025-05-01,Sales,Middle East & Africa,12279.57
+2025-05-01,IT,North America,9228.11
+2025-05-01,IT,Europe,9882.8
+2025-05-01,IT,APAC,8896.93
+2025-05-01,IT,Middle East & Africa,9452.81
+2025-05-01,Finance,North America,8020.11
+2025-05-01,Finance,Europe,7043.19
+2025-05-01,Finance,APAC,7932.93
+2025-05-01,Finance,Middle East & Africa,7197.43
+2025-05-01,HR,North America,6339.72
+2025-05-01,HR,Europe,6502.25
+2025-05-01,HR,APAC,6950.66
+2025-05-01,HR,Middle East & Africa,7451.28
+2025-06-01,Operations,North America,15471.36
+2025-06-01,Operations,Europe,18105.21
+2025-06-01,Operations,APAC,18943.41
+2025-06-01,Operations,Middle East & Africa,17498.53
+2025-06-01,Sales,North America,13446.6
+2025-06-01,Sales,Europe,11400.74
+2025-06-01,Sales,APAC,12296.59
+2025-06-01,Sales,Middle East & Africa,12678.85
+2025-06-01,IT,North America,10100.2
+2025-06-01,IT,Europe,10958.64
+2025-06-01,IT,APAC,11646.97
+2025-06-01,IT,Middle East & Africa,9024.01
+2025-06-01,Finance,North America,7505.12
+2025-06-01,Finance,Europe,7387.48
+2025-06-01,Finance,APAC,8683.8
+2025-06-01,Finance,Middle East & Africa,8092.1
+2025-06-01,HR,North America,7873.8
+2025-06-01,HR,Europe,6935.1
+2025-06-01,HR,APAC,7193.8
+2025-06-01,HR,Middle East & Africa,7664.97
+2025-07-01,Operations,North America,16696.57
+2025-07-01,Operations,Europe,21866.48
+2025-07-01,Operations,APAC,19253.74
+2025-07-01,Operations,Middle East & Africa,22076.41
+2025-07-01,Sales,North America,12085.32
+2025-07-01,Sales,Europe,12445.08
+2025-07-01,Sales,APAC,12363.77
+2025-07-01,Sales,Middle East & Africa,12283.63
+2025-07-01,IT,North America,9958.44
+2025-07-01,IT,Europe,10627.94
+2025-07-01,IT,APAC,9959.76
+2025-07-01,IT,Middle East & Africa,9996.76
+2025-07-01,Finance,North America,8081.33
+2025-07-01,Finance,Europe,8516.12
+2025-07-01,Finance,APAC,7084.39
+2025-07-01,Finance,Middle East & Africa,8387.73
+2025-07-01,HR,North America,7641.84
+2025-07-01,HR,Europe,7057.81
+2025-07-01,HR,APAC,6761.57
+2025-07-01,HR,Middle East & Africa,7755.1
+2025-08-01,Operations,North America,17794.51
+2025-08-01,Operations,Europe,15346.67
+2025-08-01,Operations,APAC,16458.14
+2025-08-01,Operations,Middle East & Africa,14435.08
+2025-08-01,Sales,North America,13005.7
+2025-08-01,Sales,Europe,12577.03
+2025-08-01,Sales,APAC,11733.99
+2025-08-01,Sales,Middle East & Africa,12370.33
+2025-08-01,IT,North America,10759.59
+2025-08-01,IT,Europe,9642.97
+2025-08-01,IT,APAC,9260.28
+2025-08-01,IT,Middle East & Africa,9332.83
+2025-08-01,Finance,North America,6280.05
+2025-08-01,Finance,Europe,7796.45
+2025-08-01,Finance,APAC,7048.63
+2025-08-01,Finance,Middle East & Africa,6723.84
+2025-08-01,HR,North America,7137.48
+2025-08-01,HR,Europe,6407.95
+2025-08-01,HR,APAC,5641.54
+2025-08-01,HR,Middle East & Africa,6677.57
+2025-09-01,Operations,North America,15173.61
+2025-09-01,Operations,Europe,14613.83
+2025-09-01,Operations,APAC,12831.41
+2025-09-01,Operations,Middle East & Africa,14541.33
+2025-09-01,Sales,North America,9671.08
+2025-09-01,Sales,Europe,9447.6
+2025-09-01,Sales,APAC,9887.83
+2025-09-01,Sales,Middle East & Africa,8490.94
+2025-09-01,IT,North America,7135.17
+2025-09-01,IT,Europe,7860.76
+2025-09-01,IT,APAC,6796.63
+2025-09-01,IT,Middle East & Africa,7471.48
+2025-09-01,Finance,North America,6183.92
+2025-09-01,Finance,Europe,6295.98
+2025-09-01,Finance,APAC,5094.54
+2025-09-01,Finance,Middle East & Africa,6381.76
+2025-09-01,HR,North America,5068.19
+2025-09-01,HR,Europe,4584.51
+2025-09-01,HR,APAC,5503.59
+2025-09-01,HR,Middle East & Africa,4481.96
+2025-10-01,Operations,North America,13173.28
+2025-10-01,Operations,Europe,13050.51
+2025-10-01,Operations,APAC,12825.41
+2025-10-01,Operations,Middle East & Africa,13528.77
+2025-10-01,Sales,North America,9873.33
+2025-10-01,Sales,Europe,8841.25
+2025-10-01,Sales,APAC,9044.91
+2025-10-01,Sales,Middle East & Africa,8779.04
+2025-10-01,IT,North America,7348.1
+2025-10-01,IT,Europe,7154.26
+2025-10-01,IT,APAC,6672.15
+2025-10-01,IT,Middle East & Africa,6942.21
+2025-10-01,Finance,North America,5312.51
+2025-10-01,Finance,Europe,5680.41
+2025-10-01,Finance,APAC,4640.4
+2025-10-01,Finance,Middle East & Africa,5308.57
+2025-10-01,HR,North America,5360.54
+2025-10-01,HR,Europe,4607.67
+2025-10-01,HR,APAC,4124.19
+2025-10-01,HR,Middle East & Africa,5234.29
+2025-11-01,Operations,North America,11501.38
+2025-11-01,Operations,Europe,13333.72
+2025-11-01,Operations,APAC,12443.69
+2025-11-01,Operations,Middle East & Africa,14252.83
+2025-11-01,Sales,North America,9954.73
+2025-11-01,Sales,Europe,10032.34
+2025-11-01,Sales,APAC,9477.58
+2025-11-01,Sales,Middle East & Africa,8203.9
+2025-11-01,IT,North America,6542.26
+2025-11-01,IT,Europe,6269.49
+2025-11-01,IT,APAC,7544.5
+2025-11-01,IT,Middle East & Africa,7676.94
+2025-11-01,Finance,North America,4855.88
+2025-11-01,Finance,Europe,5899.37
+2025-11-01,Finance,APAC,5091.66
+2025-11-01,Finance,Middle East & Africa,4877.05
+2025-11-01,HR,North America,5205.91
+2025-11-01,HR,Europe,5025.42
+2025-11-01,HR,APAC,4405.36
+2025-11-01,HR,Middle East & Africa,5324.74
